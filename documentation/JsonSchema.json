@@ -1,0 +1,27 @@
+{
+  "search_id": "uuid",
+  "origin": "HAM",
+  "date_from": "2025-09-01",
+  "date_to": "2025-09-30",
+  "trip_type": "oneway|round",
+  "adults": 1,
+  "currency": "EUR",
+  "results": [
+    {
+      "provider": "amadeus|skyscanner|kiwi",
+      "destination": "JFK",
+      "price": { "amount": 245.10, "currency": "EUR" },
+      "itineraries": [{
+        "segments": [{
+          "carrier": "LH",
+          "flightNumber": "1234",
+          "from": "HAM",
+          "to": "FRA",
+          "departure": "2025-09-14T08:20:00+02:00",
+          "arrival": "2025-09-14T09:30:00+02:00"
+        }]
+      }],
+      "deeplink": "https://… (provider booking link)"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[project]
+name = "ham-anywhere-backend"
+version = "0.1.0"
+
+[tool.pip-tools]
+# Freeze with pip-compile if you like
+
+# Install:
+# fastapi uvicorn[standard] httpx pydantic-settings python-dotenv redis

@@ -1,0 +1,15 @@
+# exclude virtual environment folder
+.venv/
+venv/
+.env
+
+# exclude python cache files
+*.pyc
+*.pyo
+*pychache*
+.ipynb_checkpoints/
+
+# exclude .vscode settings
+.vscode/
+
+# exclude data folder
